@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-16 21:06:20">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>Lab01 - User Import Transform Map</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>38fa4d332f41131034d3258a6fa4e34d</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>9073bdcc2f51931034d3258a6fa4e3fa</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab01_users_u_city</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_city" table="u_lab01_users"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=city</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>city</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_city</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab01_users</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:53</sys_created_on><sys_id>3eff81ff2f41131034d3258a6fa4e300</sys_id><sys_name>city</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab01_users_u_city</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:53</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>484473332</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>1873bdcc2f51931034d3258a6fa4e3fc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f953b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users.city</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>07ff81ffd1411310fc98cd70cab7312d</update_guid>
+<update_guid_history>07ff81ffd1411310fc98cd70cab7312d:484473332</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_a506a9c42f11931034d3258a6fa4e3a9</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab01 Users to sys_user"&gt;af0565842f1d531034d3258a6fa4e3aa&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_email&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab01_users&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:07:41&lt;/sys_created_on&gt;&lt;sys_id&gt;a506a9c42f11931034d3258a6fa4e3a9&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_email&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_a506a9c42f11931034d3258a6fa4e3a9&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:07:41&lt;/sys_updated_on&gt;&lt;target_field&gt;email&lt;/target_field&gt;&lt;target_table&gt;sys_user&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-123264663</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>1873fdcc2f51931034d3258a6fa4e33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28077c0b60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>u_email</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>6106a9c43911931087daf1adaf083cd1</update_guid>
+<update_guid_history>6106a9c43911931087daf1adaf083cd1:-123264663</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab01_users_u_title</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_title" table="u_lab01_users"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=title</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>title</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_title</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab01_users</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:53</sys_created_on><sys_id>f2ff81ff2f41131034d3258a6fa4e309</sys_id><sys_name>title</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab01_users_u_title</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:53</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>326759469</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>1c73bdcc2f51931034d3258a6fa4e3fd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f95800000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users.title</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>43ff81ffc24113104fd22767e6afce36</update_guid>
+<update_guid_history>43ff81ffc24113104fd22767e6afce36:326759469</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_script_035825c82f11931034d3258a6fa4e358</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_script"&gt;&lt;sys_transform_script action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;map display_value="Lab01 Users to sys_user"&gt;af0565842f1d531034d3258a6fa4e3aa&lt;/map&gt;&lt;order&gt;100&lt;/order&gt;&lt;script&gt;&lt;![CDATA[// Lab 01 - Transform Map "onBefore" script
+// Table: your Import Set table (e.g. u_lab01_users)  -&gt;  Target: sys_user
+// Coalesce: user_name only (set Coalesce = true on that field map)
+// Check your Import Set column names (u_user_name etc.) and edit if they differ.
+
+(function runTransformScript(source, map, log, target /*undefined onStart*/ ) {
+
+    var userName = (source.u_user_name + '').trim().toLowerCase();
+    var lastName = (source.u_last_name + '').trim();
+    var email    = (source.u_email + '').trim().toLowerCase();
+
+    // 1. Reject rows with no last name
+    if (!lastName) {
+        log.warn('Lab01 skipped ' + userName + ': last name is blank');
+        ignore = true;
+        return;
+    }
+
+    // 2. Reject rows with an invalid email address
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        log.warn('Lab01 skipped ' + userName + ': invalid email "' + email + '"');
+        ignore = true;
+        return;
+    }
+
+    // 3. Normalise the SOURCE values; the field maps (which run after onBefore)
+    //    copy them to the target, so cleaning target here would be overwritten.
+    source.u_user_name  = userName;
+    source.u_email      = email;
+    source.u_first_name = (source.u_first_name + '').trim()
+        .toLowerCase().replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+    source.u_title      = (source.u_title + '').trim();
+
+})(source, map, log, target);
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_transform_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:18:37&lt;/sys_created_on&gt;&lt;sys_id&gt;035825c82f11931034d3258a6fa4e358&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;onBefore&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_script_035825c82f11931034d3258a6fa4e358&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:18:37&lt;/sys_updated_on&gt;&lt;when&gt;onBefore&lt;/when&gt;&lt;/sys_transform_script&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;035825c82f11931034d3258a6fa4e358&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:18:37&lt;/sys_created_on&gt;&lt;sys_id&gt;bd882dc82f11931034d3258a6fa4e3b1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:18:37&lt;/sys_updated_on&gt;&lt;table&gt;sys_transform_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1170405835</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>1c73fdcc2f51931034d3258a6fa4e33e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28081c4f50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>onBefore</target_name>
+<type>Transform Script</type>
+<update_domain>global</update_domain>
+<update_guid>8a882dc81e119310091150f1043fd5b8</update_guid>
+<update_guid_history>8a882dc81e119310091150f1043fd5b8:-1170405835</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab01_users_u_user_name</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_user_name" table="u_lab01_users"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=user_name</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>user_name</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_user_name</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab01_users</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:53</sys_created_on><sys_id>f6ff81ff2f41131034d3258a6fa4e304</sys_id><sys_name>user_name</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab01_users_u_user_name</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:53</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>1663667174</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>5073bdcc2f51931034d3258a6fa4e3fe</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f95510000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users.user_name</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>c3ff81ffcb411310eab30bc30a638230</update_guid>
+<update_guid_history>c3ff81ffcb411310eab30bc30a638230:1663667174</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_data_source_daff89bf2f41131034d3258a6fa4e3b0</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_data_source"&gt;&lt;sys_data_source action="INSERT_OR_UPDATE"&gt;&lt;batch_size&gt;1000&lt;/batch_size&gt;&lt;category/&gt;&lt;connection_override_last_success_time/&gt;&lt;connection_timeout&gt;0&lt;/connection_timeout&gt;&lt;connection_url&gt;attachment://sys_data_source:daff89bf2f41131034d3258a6fa4e3b0/lab01_users.csv&lt;/connection_url&gt;&lt;connection_url_parameters/&gt;&lt;csv_delimiter/&gt;&lt;data_in_single_column&gt;false&lt;/data_in_single_column&gt;&lt;data_loader&gt;&lt;![CDATA[(function loadData(import_set_table, data_source, import_log, last_success_import_time, partition_info) {
+
+ // Add your code here to insert data to import_set_table 
+
+})(import_set_table, data_source, import_log, last_success_import_time, partition_info);]]&gt;&lt;/data_loader&gt;&lt;database_name/&gt;&lt;database_port/&gt;&lt;discard_arrays&gt;true&lt;/discard_arrays&gt;&lt;enable_parallel_loading&gt;false&lt;/enable_parallel_loading&gt;&lt;expand_node_children&gt;false&lt;/expand_node_children&gt;&lt;file_path&gt;lab01_users.csv&lt;/file_path&gt;&lt;file_retrieval_method&gt;Attachment&lt;/file_retrieval_method&gt;&lt;format&gt;CSV&lt;/format&gt;&lt;glide_keystore&gt;false&lt;/glide_keystore&gt;&lt;header_row&gt;1&lt;/header_row&gt;&lt;import_connection_alias/&gt;&lt;import_set_table_label/&gt;&lt;import_set_table_name&gt;u_lab01_users&lt;/import_set_table_name&gt;&lt;instance_name/&gt;&lt;jdbc_password/&gt;&lt;jdbc_server/&gt;&lt;jdbc_user_name/&gt;&lt;jpath_root_node/&gt;&lt;last_run_database_field/&gt;&lt;last_run_datetime/&gt;&lt;last_success_import_time/&gt;&lt;ldap_target/&gt;&lt;ldapprobe_result_set_rows&gt;200&lt;/ldapprobe_result_set_rows&gt;&lt;limit/&gt;&lt;maximum_rows/&gt;&lt;mid_server/&gt;&lt;name&gt;lab01_users.csv (Uploaded)&lt;/name&gt;&lt;offset&gt;0&lt;/offset&gt;&lt;oracle_port&gt;1521&lt;/oracle_port&gt;&lt;oracle_sid&gt;orcl&lt;/oracle_sid&gt;&lt;parallel_loading_script&gt;&lt;![CDATA[(function loadTasks(parallel_job_loader, data_source, import_log, last_success_import_time) {
+
+	// Invoke third party API, create partitions and insert partitions info in parallel job table
+
+})(parallel_job_loader, data_source, import_log, last_success_import_time);]]&gt;&lt;/parallel_loading_script&gt;&lt;parsing_script&gt;&lt;![CDATA[// The input value can be accessed through the variables named "line", "lineNumber" and "result"// The function uses result variable to return parse result back. (function(line,lineNumber,result) {	// add code here})(line,lineNumber,result);]]&gt;&lt;/parsing_script&gt;&lt;properties/&gt;&lt;query&gt;All Rows from Table&lt;/query&gt;&lt;query_timeout&gt;0&lt;/query_timeout&gt;&lt;request_action/&gt;&lt;scp_authentication&gt;Username and Password&lt;/scp_authentication&gt;&lt;scp_password/&gt;&lt;scp_port/&gt;&lt;scp_server/&gt;&lt;scp_user_name/&gt;&lt;sheet_name&gt;1&lt;/sheet_name&gt;&lt;sheet_number&gt;1&lt;/sheet_number&gt;&lt;sql_statement/&gt;&lt;ssh_keyfile_path/&gt;&lt;support_pagination&gt;false&lt;/support_pagination&gt;&lt;sys_class_name&gt;sys_data_source&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-15 23:52:51&lt;/sys_created_on&gt;&lt;sys_id&gt;daff89bf2f41131034d3258a6fa4e3b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;lab01_users.csv (Uploaded)&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_data_source_daff89bf2f41131034d3258a6fa4e3b0&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-15 23:52:54&lt;/sys_updated_on&gt;&lt;table_name/&gt;&lt;type&gt;File&lt;/type&gt;&lt;use_batch_import&gt;false&lt;/use_batch_import&gt;&lt;use_import_connection_alias&gt;false&lt;/use_import_connection_alias&gt;&lt;use_integrated_authentication&gt;false&lt;/use_integrated_authentication&gt;&lt;use_last_run_datetime&gt;false&lt;/use_last_run_datetime&gt;&lt;xpath_root_node/&gt;&lt;zipped&gt;false&lt;/zipped&gt;&lt;/sys_data_source&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-373519716</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>5873bdcc2f51931034d3258a6fa4e3fb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f971d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>lab01_users.csv (Uploaded)</target_name>
+<type>Data Source</type>
+<update_domain>global</update_domain>
+<update_guid>c7ff81ff164113104f76d133109c2c6e</update_guid>
+<update_guid_history>c7ff81ff164113104f76d133109c2c6e:-373519716,c3ff81ff19411310ed6a8bcf9b64275f:-1810398373</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab01_users_u_email</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_email" table="u_lab01_users"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=email</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>email</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_email</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab01_users</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:53</sys_created_on><sys_id>feff81ff2f41131034d3258a6fa4e30d</sys_id><sys_name>email</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab01_users_u_email</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:53</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-782934679</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>5c73bdcc2f51931034d3258a6fa4e3fc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f95b70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users.email</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>cfff81ffe1411310877cd134a94a313b</update_guid>
+<update_guid_history>cfff81ffe1411310877cd134a94a313b:-782934679</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_ad06a9c42f11931034d3258a6fa4e3d2</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab01 Users to sys_user"&gt;af0565842f1d531034d3258a6fa4e3aa&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_title&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab01_users&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:07:41&lt;/sys_created_on&gt;&lt;sys_id&gt;ad06a9c42f11931034d3258a6fa4e3d2&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_title&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_ad06a9c42f11931034d3258a6fa4e3d2&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:07:41&lt;/sys_updated_on&gt;&lt;target_field&gt;title&lt;/target_field&gt;&lt;target_table&gt;sys_user&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1931071579</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>5c73fdcc2f51931034d3258a6fa4e33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28077c0e00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>u_title</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>3506a9c4e9119310647167c0ab5260d5</update_guid>
+<update_guid_history>3506a9c4e9119310647167c0ab5260d5:-1931071579</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab01_users_u_first_name</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_first_name" table="u_lab01_users"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=first_name</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>first_name</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_first_name</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab01_users</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:53</sys_created_on><sys_id>7aff81ff2f41131034d3258a6fa4e30b</sys_id><sys_name>first_name</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab01_users_u_first_name</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:53</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1371850943</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>9073bdcc2f51931034d3258a6fa4e3fd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f95940000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users.first_name</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>03ff81ff21411310233c49ab4acb2839</update_guid>
+<update_guid_history>03ff81ff21411310233c49ab4acb2839:-1371850943</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_f506a9c42f11931034d3258a6fa4e3df</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;true&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab01 Users to sys_user"&gt;af0565842f1d531034d3258a6fa4e3aa&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_user_name&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab01_users&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:07:41&lt;/sys_created_on&gt;&lt;sys_id&gt;f506a9c42f11931034d3258a6fa4e3df&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_user_name&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_f506a9c42f11931034d3258a6fa4e3df&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:58:23&lt;/sys_updated_on&gt;&lt;target_field&gt;user_name&lt;/target_field&gt;&lt;target_table&gt;sys_user&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1523257647</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>9073fdcc2f51931034d3258a6fa4e33e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a280a62ded0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>u_user_name</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>a8a1750c8a5193106c53ee182ed32777</update_guid>
+<update_guid_history>a8a1750c8a5193106c53ee182ed32777:1523257647,e80ee944cd519310e7508fad9c14425a:34277036,fc366dc4179d531077f94e22addd8a7f:1523257647,7d06a9c4c411931008133ea9943cf1e1:34277036</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_3506a9c42f11931034d3258a6fa4e3db</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab01 Users to sys_user"&gt;af0565842f1d531034d3258a6fa4e3aa&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_first_name&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab01_users&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:07:41&lt;/sys_created_on&gt;&lt;sys_id&gt;3506a9c42f11931034d3258a6fa4e3db&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_first_name&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_3506a9c42f11931034d3258a6fa4e3db&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:07:41&lt;/sys_updated_on&gt;&lt;target_field&gt;first_name&lt;/target_field&gt;&lt;target_table&gt;sys_user&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>681475021</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>9473bdcc2f51931034d3258a6fa4e3fe</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28077c13e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>u_first_name</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>b906a9c47d119310684572f47f1998dd</update_guid>
+<update_guid_history>b906a9c47d119310684572f47f1998dd:681475021</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_db_object_36ff41ff2f41131034d3258a6fa4e3b1</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access/><actions_access>false</actions_access><alter_access>false</alter_access><caller_access/><client_scripts_access>false</client_scripts_access><configuration_access>false</configuration_access><create_access>false</create_access><create_access_controls>false</create_access_controls><delete_access>false</delete_access><filter_extension/><is_data_interface>false</is_data_interface><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>Lab01 Users</label><live_feed_enabled>false</live_feed_enabled><name>u_lab01_users</name><number_ref/><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class display_value="Import Set Row" name="sys_import_set_row">06803e7b8c1103100a22deb6dd2b4e9c</super_class><sys_class_name>sys_db_object</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:53</sys_created_on><sys_id>36ff41ff2f41131034d3258a6fa4e3b1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Lab01 Users</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_db_object_36ff41ff2f41131034d3258a6fa4e3b1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:53</sys_updated_on><update_access>false</update_access><user_role/><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+<payload_hash>-121444572</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>9c73bdcc2f51931034d3258a6fa4e3fb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f95160000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users</target_name>
+<type>Table</type>
+<update_domain>global</update_domain>
+<update_guid>03ff81ff2541131074c2c0044e95f22a</update_guid>
+<update_guid_history>03ff81ff2541131074c2c0044e95f22a:-121444572</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_7106a9c42f11931034d3258a6fa4e3d7</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab01 Users to sys_user"&gt;af0565842f1d531034d3258a6fa4e3aa&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_last_name&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab01_users&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:07:41&lt;/sys_created_on&gt;&lt;sys_id&gt;7106a9c42f11931034d3258a6fa4e3d7&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_last_name&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_7106a9c42f11931034d3258a6fa4e3d7&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:07:41&lt;/sys_updated_on&gt;&lt;target_field&gt;last_name&lt;/target_field&gt;&lt;target_table&gt;sys_user&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1678356767</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>9c73fdcc2f51931034d3258a6fa4e33c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28077c10e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>u_last_name</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>f506a9c4d2119310f0cde51c238c22d9</update_guid>
+<update_guid_history>f506a9c4d2119310f0cde51c238c22d9:-1678356767</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab01_users_null</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="" extends="sys_import_set_row" table="u_lab01_users"><active>true</active><array>false</array><attributes>enforce_dot_walk_cross_scope_access=true</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label/><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element/><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Collection">collection</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab01_users</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:53</sys_created_on><sys_id>3eff41ff2f41131034d3258a6fa4e3f5</sys_id><sys_name>u_lab01_users</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab01_users_null</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:53</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1910601053</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>d073bdcc2f51931034d3258a6fa4e3fc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f94cf0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>3eff81fff34113103c86facbf813bc24</update_guid>
+<update_guid_history>3eff81fff34113103c86facbf813bc24:-1910601053</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_a106a9c42f11931034d3258a6fa4e3a2</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab01 Users to sys_user"&gt;af0565842f1d531034d3258a6fa4e3aa&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_city&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab01_users&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:07:41&lt;/sys_created_on&gt;&lt;sys_id&gt;a106a9c42f11931034d3258a6fa4e3a2&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_city&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_a106a9c42f11931034d3258a6fa4e3a2&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:07:41&lt;/sys_updated_on&gt;&lt;target_field&gt;city&lt;/target_field&gt;&lt;target_table&gt;sys_user&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1474166560</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>d073fdcc2f51931034d3258a6fa4e33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28077c08b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>u_city</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>e506a9c42e11931089dcf4ed7e7edda7</update_guid>
+<update_guid_history>e506a9c42e11931089dcf4ed7e7edda7:-1474166560</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab01_users_u_last_name</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_last_name" table="u_lab01_users"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=last_name</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>last_name</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_last_name</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab01_users</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:53</sys_created_on><sys_id>7eff81ff2f41131034d3258a6fa4e306</sys_id><sys_name>last_name</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab01_users_u_last_name</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:53</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>1653897201</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>d473bdcc2f51931034d3258a6fa4e3fd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f956b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users.last_name</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>83ff81ffea411310d1d3af4064d63333</update_guid>
+<update_guid_history>83ff81ffea411310d1d3af4064d63333:1653897201</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_map_af0565842f1d531034d3258a6fa4e3aa</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_map"&gt;&lt;sys_transform_map action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;copy_empty_fields&gt;false&lt;/copy_empty_fields&gt;&lt;create_new_record_on_empty_coalesce_fields&gt;false&lt;/create_new_record_on_empty_coalesce_fields&gt;&lt;enforce_mandatory_fields&gt;No&lt;/enforce_mandatory_fields&gt;&lt;name&gt;Lab01 Users to sys_user&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;run_business_rules&gt;true&lt;/run_business_rules&gt;&lt;run_script&gt;false&lt;/run_script&gt;&lt;script&gt;&lt;![CDATA[(function transformRow(source, target, map, log, isUpdate) {
+
+	// Add your code here
+
+})(source, target, map, log, action==="update");]]&gt;&lt;/script&gt;&lt;source_table&gt;u_lab01_users&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_map&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 20:07:09&lt;/sys_created_on&gt;&lt;sys_id&gt;af0565842f1d531034d3258a6fa4e3aa&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Lab01 Users to sys_user&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_map_af0565842f1d531034d3258a6fa4e3aa&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 20:07:09&lt;/sys_updated_on&gt;&lt;target_table&gt;sys_user&lt;/target_table&gt;&lt;/sys_transform_map&gt;&lt;/record_update&gt;</payload>
+<payload_hash>655027872</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>d473fdcc2f51931034d3258a6fa4e33e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2807745640000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table/>
+<target_name>Lab01 Users to sys_user</target_name>
+<type>Table Transform Map</type>
+<update_domain>global</update_domain>
+<update_guid>cee565844211931079b026d04ca9a015</update_guid>
+<update_guid_history>cee565844211931079b026d04ca9a015:655027872</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_app_module_8fff81ff2f41131034d3258a6fa4e370</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="System Import Sets">import_sets</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>LIST</link_type><map_page/><mobile_title>Lab01 Users</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>u_lab01_users</name><order>1100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 23:52:54</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>8fff81ff2f41131034d3258a6fa4e370</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Lab01 Users</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_app_module_8fff81ff2f41131034d3258a6fa4e370</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 23:52:54</sys_updated_on><timeline_page/><title>Lab01 Users</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+<payload_hash>-798524520</payload_hash>
+<remote_update_set display_value="Lab01 - User Import Transform Map">9073bdcc2f51931034d3258a6fa4e3fa</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 21:06:18</sys_created_on>
+<sys_id>d873bdcc2f51931034d3258a6fa4e3fa</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27c1f977a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 21:06:18</sys_updated_on>
+<table>u_lab01_users</table>
+<target_name>Lab01 Users</target_name>
+<type>Module</type>
+<update_domain>global</update_domain>
+<update_guid>47ff81ffbf41131046c5f963e4e4fd77</update_guid>
+<update_guid_history>47ff81ffbf41131046c5f963e4e4fd77:-798524520</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
