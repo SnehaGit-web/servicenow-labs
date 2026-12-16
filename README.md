@@ -8,7 +8,7 @@ These are portfolio projects, not production work.
 | 01 | [IT Support & SLA Management](01-it-support-sla/) | Incident config, UI Policy, Client Script, Business Rule, Flow Designer escalation, SLA, Platform Analytics dashboard | Complete |
 | 02 | [Hardware Request Catalog](02-hardware-request-catalog/) | Service Catalog item, variables, manager-approval flow, catalog task | Complete |
 | 03 | [Accessible Request Status Widget](03-accessible-request-widget/) | Custom Service Portal widget (server script, AngularJS template, CSS), GlideRecordSecure, WCAG testing | Complete |
-| 04 | Import Set and Transform Map | Import Sets, coalesce, onBefore scripting, update sets, runbook | Complete |
+| 04 | [Import Set and Transform Map](04-import-set-transform-map/) | Import Sets, coalesce, onBefore scripting, update sets, runbook | Complete |
 
 Each project documents the business need, my role, user stories with
 acceptance criteria, the solution, a configured-vs-custom decision log,
@@ -29,6 +29,7 @@ a test plan, screenshots, and the exported update set.
   approvals, if/else logic, wait conditions)
 - **Delivery practices:** user stories, acceptance criteria, fit-to-standard
   decisions, test plans, update sets
+- **Data import and administration:** Import Sets, Transform Maps, coalesce, onBefore validation scripting, import error troubleshooting, update set export, runbook documentation
 
 ## Certification
-ServiceNow Certified System Administrator (CSA): in progress, expected Dec 2026
+ServiceNow Certified System Administrator (CSA)
