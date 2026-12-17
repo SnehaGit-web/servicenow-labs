@@ -10,6 +10,7 @@ These are portfolio projects, not production work.
 | 03 | [Accessible Request Status Widget](03-accessible-request-widget/) | Custom Service Portal widget (server script, AngularJS template, CSS), GlideRecordSecure, WCAG testing | Complete |
 | 04 | [Import Set and Transform Map](04-import-set-transform-map/) | Import Sets, coalesce, onBefore scripting, update sets, runbook | Complete |
 | 05 | [Update Set Promotion](05-update-set-promotion/) | Update Sets (preview, collision, commit, back out), Data Policies, Record Producers, dev-to-test promotion, runbook | Complete |
+| 06 | [CMDB Import and Data Quality](06-cmdb-import-health/) | CMDB (cmdb_ci_server), Import Sets, Transform Maps, coalesce, service dependency map, data-quality checks, runbook | Complete |
 
 Each project documents the business need, my role, user stories with
 acceptance criteria, the solution, a configured-vs-custom decision log,
