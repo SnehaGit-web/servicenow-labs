@@ -14,7 +14,8 @@ These are portfolio projects, not production work.
 
 Each project documents the business need, my role, user stories with
 acceptance criteria, the solution, a configured-vs-custom decision log,
-a test plan, screenshots, and the exported update set.
+a test plan, screenshots, and the exported update set. Labs 04-06 also
+include a runbook with verification, rollback and troubleshooting.
 
 ## Skills demonstrated
 - **Service Portal development:** custom widgets (server script, AngularJS
@@ -25,13 +26,21 @@ a test plan, screenshots, and the exported update set.
   using GlideRecordSecure
 - **ITSM / ITIL:** incident management, prioritization (impact × urgency),
   escalation, SLAs and OLAs, request fulfilment and approvals
-- **Platform configuration:** forms, dictionary fields, UI Policies, Service
-  Catalog items and variables, SLA definitions, reports, dashboards
+- **Platform configuration:** forms, dictionary fields, UI Policies, Data
+  Policies, Service Catalog items and variables, Record Producers, SLA
+  definitions, reports, dashboards
 - **Automation:** Flow Designer (record and Service Catalog triggers,
   approvals, if/else logic, wait conditions)
 - **Delivery practices:** user stories, acceptance criteria, fit-to-standard
   decisions, test plans, update sets
-- **Data import and administration:** Import Sets, Transform Maps, coalesce, onBefore validation scripting, import error troubleshooting, update set export, runbook documentation
+- **Data import and administration:** Import Sets, Transform Maps, coalesce,
+  onBefore validation scripting, import error troubleshooting
+- **Release management:** update set export, preview, collision resolution,
+  commit and back out between two instances
+- **CMDB:** importing CIs, service dependency relationships, data-quality
+  checks (missing fields, duplicates) and cleanup
+- **Documentation:** runbooks covering procedure, verification, rollback
+  and troubleshooting
 
 ## Certification
-ServiceNow Certified System Administrator (CSA)
+ServiceNow Certified System Administrator (CSA), 12/2026
