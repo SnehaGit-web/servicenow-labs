@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-17 18:29:39">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>Lab06 - CMDB Server Import</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>e0700a502fddd31034d3258a6fa4e33e</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>c72912182f91171034d3258a6fa4e3d0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_cc718ed82fddd31034d3258a6fa4e3d6</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab06 Servers to cmdb_ci_server"&gt;ec2146d82fddd31034d3258a6fa4e371&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_ip_address&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab06_cmdb_servers&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:45:56&lt;/sys_created_on&gt;&lt;sys_id&gt;cc718ed82fddd31034d3258a6fa4e3d6&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_ip_address&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_cc718ed82fddd31034d3258a6fa4e3d6&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:45:56&lt;/sys_updated_on&gt;&lt;target_field&gt;ip_address&lt;/target_field&gt;&lt;target_table&gt;cmdb_ci_server&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-815819386</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>032912182f91171034d3258a6fa4e3d6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e5673d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>u_ip_address</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>08718ed8d7ddd310f345293d4b910bd9</update_guid>
+<update_guid_history>08718ed8d7ddd310f345293d4b910bd9:-815819386</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab06_cmdb_servers_null</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="" extends="sys_import_set_row" table="u_lab06_cmdb_servers"><active>true</active><array>false</array><attributes>enforce_dot_walk_cross_scope_access=true</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label/><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element/><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Collection">collection</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab06_cmdb_servers</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:46</sys_created_on><sys_id>98f0ce982fddd31034d3258a6fa4e31a</sys_id><sys_name>u_lab06_cmdb_servers</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab06_cmdb_servers_null</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:46</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>1343317171</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>072912182f91171034d3258a6fa4e3d2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e36e260000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>24f0ce989bddd3103b623361f7da003d</update_guid>
+<update_guid_history>24f0ce989bddd3103b623361f7da003d:1343317171</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab06_cmdb_servers_u_os</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_os" table="u_lab06_cmdb_servers"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=os</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>os</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_os</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab06_cmdb_servers</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:46</sys_created_on><sys_id>14f0ce982fddd31034d3258a6fa4e321</sys_id><sys_name>os</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab06_cmdb_servers_u_os</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:46</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>635694513</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>0b2912182f91171034d3258a6fa4e3d3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e36e7e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers.os</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>a4f0ce98c7ddd310d525e7b842c97444</update_guid>
+<update_guid_history>a4f0ce98c7ddd310d525e7b842c97444:635694513</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_app_module_a4f0ce982fddd31034d3258a6fa4e382</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="System Import Sets">import_sets</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>LIST</link_type><map_page/><mobile_title>Lab06 CMDB Servers</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>u_lab06_cmdb_servers</name><order>1100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:47</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a4f0ce982fddd31034d3258a6fa4e382</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Lab06 CMDB Servers</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_app_module_a4f0ce982fddd31034d3258a6fa4e382</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:47</sys_updated_on><timeline_page/><title>Lab06 CMDB Servers</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+<payload_hash>1498311289</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>0f2912182f91171034d3258a6fa4e3d0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e370570000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers</target_name>
+<type>Module</type>
+<update_domain>global</update_domain>
+<update_guid>6cf0ce980addd310512a4b762553f085</update_guid>
+<update_guid_history>6cf0ce980addd310512a4b762553f085:1498311289</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_08718ed82fddd31034d3258a6fa4e3f0</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab06 Servers to cmdb_ci_server"&gt;ec2146d82fddd31034d3258a6fa4e371&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_os&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab06_cmdb_servers&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:45:56&lt;/sys_created_on&gt;&lt;sys_id&gt;08718ed82fddd31034d3258a6fa4e3f0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_os&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_08718ed82fddd31034d3258a6fa4e3f0&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:45:56&lt;/sys_updated_on&gt;&lt;target_field&gt;os&lt;/target_field&gt;&lt;target_table&gt;cmdb_ci_server&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>35530126</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>0f2912182f91171034d3258a6fa4e3d4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e567e10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>u_os</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>40718ed82addd310b4cdba44c8e1e1f3</update_guid>
+<update_guid_history>40718ed82addd310b4cdba44c8e1e1f3:35530126</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_44718ed82fddd31034d3258a6fa4e3db</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab06 Servers to cmdb_ci_server"&gt;ec2146d82fddd31034d3258a6fa4e371&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_ram&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab06_cmdb_servers&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:45:56&lt;/sys_created_on&gt;&lt;sys_id&gt;44718ed82fddd31034d3258a6fa4e3db&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_ram&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_44718ed82fddd31034d3258a6fa4e3db&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:45:56&lt;/sys_updated_on&gt;&lt;target_field&gt;ram&lt;/target_field&gt;&lt;target_table&gt;cmdb_ci_server&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1479511528</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>432912182f91171034d3258a6fa4e3d5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e5676b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>u_ram</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>8c718ed80bddd310f70be5330622cfdd</update_guid>
+<update_guid_history>8c718ed80bddd310f70be5330622cfdd:-1479511528</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_map_ec2146d82fddd31034d3258a6fa4e371</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_map"&gt;&lt;sys_transform_map action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;copy_empty_fields&gt;false&lt;/copy_empty_fields&gt;&lt;create_new_record_on_empty_coalesce_fields&gt;false&lt;/create_new_record_on_empty_coalesce_fields&gt;&lt;enforce_mandatory_fields&gt;No&lt;/enforce_mandatory_fields&gt;&lt;name&gt;Lab06 Servers to cmdb_ci_server&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;run_business_rules&gt;true&lt;/run_business_rules&gt;&lt;run_script&gt;false&lt;/run_script&gt;&lt;script&gt;&lt;![CDATA[(function transformRow(source, target, map, log, isUpdate) {
+
+	// Add your code here
+
+})(source, target, map, log, action==="update");]]&gt;&lt;/script&gt;&lt;source_table&gt;u_lab06_cmdb_servers&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_map&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:45:50&lt;/sys_created_on&gt;&lt;sys_id&gt;ec2146d82fddd31034d3258a6fa4e371&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Lab06 Servers to cmdb_ci_server&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_map_ec2146d82fddd31034d3258a6fa4e371&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:45:50&lt;/sys_updated_on&gt;&lt;target_table&gt;cmdb_ci_server&lt;/target_table&gt;&lt;/sys_transform_map&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-846753230</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>472912182f91171034d3258a6fa4e3d6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e54eac0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>Lab06 Servers to cmdb_ci_server</target_name>
+<type>Table Transform Map</type>
+<update_domain>global</update_domain>
+<update_guid>a6614ed85cddd310cef920e1d0403e5e</update_guid>
+<update_guid_history>a6614ed85cddd310cef920e1d0403e5e:-846753230</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab06_cmdb_servers_u_cpu_count</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_cpu_count" table="u_lab06_cmdb_servers"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=cpu_count</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>cpu_count</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_cpu_count</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab06_cmdb_servers</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:46</sys_created_on><sys_id>68f0ce982fddd31034d3258a6fa4e32d</sys_id><sys_name>cpu_count</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab06_cmdb_servers_u_cpu_count</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:46</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1102771293</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>4b2912182f91171034d3258a6fa4e3d2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e36f090000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers.cpu_count</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>60f0ce98a9ddd3107003ff96bc112c53</update_guid>
+<update_guid_history>60f0ce98a9ddd3107003ff96bc112c53:-1102771293</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab06_cmdb_servers_u_ram</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_ram" table="u_lab06_cmdb_servers"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=ram</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>ram</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_ram</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab06_cmdb_servers</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:46</sys_created_on><sys_id>d0f0ce982fddd31034d3258a6fa4e32b</sys_id><sys_name>ram</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab06_cmdb_servers_u_ram</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:46</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-12906399</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>4f2912182f91171034d3258a6fa4e3d3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e36ef50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers.ram</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>a0f0ce982addd310cdf9b489d8642b50</update_guid>
+<update_guid_history>a0f0ce982addd310cdf9b489d8642b50:-12906399</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab06_cmdb_servers_u_serial_number</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_serial_number" table="u_lab06_cmdb_servers"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=serial_number</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>serial_number</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_serial_number</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab06_cmdb_servers</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:46</sys_created_on><sys_id>d4f0ce982fddd31034d3258a6fa4e326</sys_id><sys_name>serial_number</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab06_cmdb_servers_u_serial_number</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:46</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>1228409423</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>832912182f91171034d3258a6fa4e3d4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e36eba0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers.serial_number</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>24f0ce9885ddd31055053adcd048034a</update_guid>
+<update_guid_history>24f0ce9885ddd31055053adcd048034a:1228409423</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_8c718ed82fddd31034d3258a6fa4e3f4</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;true&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab06 Servers to cmdb_ci_server"&gt;ec2146d82fddd31034d3258a6fa4e371&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_serial_number&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab06_cmdb_servers&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:45:56&lt;/sys_created_on&gt;&lt;sys_id&gt;8c718ed82fddd31034d3258a6fa4e3f4&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_serial_number&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_8c718ed82fddd31034d3258a6fa4e3f4&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:46:17&lt;/sys_updated_on&gt;&lt;target_field&gt;serial_number&lt;/target_field&gt;&lt;target_table&gt;cmdb_ci_server&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>777239199</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>872912182f91171034d3258a6fa4e3d5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e5b9920000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>u_serial_number</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>d581421cd8ddd310d357efd60025d069</update_guid>
+<update_guid_history>d581421cd8ddd310d357efd60025d069:777239199,c4718ed846ddd310e001db34a4769bf7:-366401342</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_data_source_18f08e982fddd31034d3258a6fa4e3ff</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_data_source"&gt;&lt;sys_data_source action="INSERT_OR_UPDATE"&gt;&lt;batch_size&gt;1000&lt;/batch_size&gt;&lt;category/&gt;&lt;connection_override_last_success_time/&gt;&lt;connection_timeout&gt;0&lt;/connection_timeout&gt;&lt;connection_url&gt;attachment://sys_data_source:18f08e982fddd31034d3258a6fa4e3ff/lab06_cmdb_servers.csv&lt;/connection_url&gt;&lt;connection_url_parameters/&gt;&lt;csv_delimiter/&gt;&lt;data_in_single_column&gt;false&lt;/data_in_single_column&gt;&lt;data_loader&gt;&lt;![CDATA[(function loadData(import_set_table, data_source, import_log, last_success_import_time, partition_info) {
+
+ // Add your code here to insert data to import_set_table 
+
+})(import_set_table, data_source, import_log, last_success_import_time, partition_info);]]&gt;&lt;/data_loader&gt;&lt;database_name/&gt;&lt;database_port/&gt;&lt;discard_arrays&gt;true&lt;/discard_arrays&gt;&lt;enable_parallel_loading&gt;false&lt;/enable_parallel_loading&gt;&lt;expand_node_children&gt;false&lt;/expand_node_children&gt;&lt;file_path&gt;lab06_cmdb_servers.csv&lt;/file_path&gt;&lt;file_retrieval_method&gt;Attachment&lt;/file_retrieval_method&gt;&lt;format&gt;CSV&lt;/format&gt;&lt;glide_keystore&gt;false&lt;/glide_keystore&gt;&lt;header_row&gt;1&lt;/header_row&gt;&lt;import_connection_alias/&gt;&lt;import_set_table_label/&gt;&lt;import_set_table_name&gt;u_lab06_cmdb_servers&lt;/import_set_table_name&gt;&lt;instance_name/&gt;&lt;jdbc_password/&gt;&lt;jdbc_server/&gt;&lt;jdbc_user_name/&gt;&lt;jpath_root_node/&gt;&lt;last_run_database_field/&gt;&lt;last_run_datetime/&gt;&lt;last_success_import_time/&gt;&lt;ldap_target/&gt;&lt;ldapprobe_result_set_rows&gt;200&lt;/ldapprobe_result_set_rows&gt;&lt;limit/&gt;&lt;maximum_rows/&gt;&lt;mid_server/&gt;&lt;name&gt;lab06_cmdb_servers.csv (Uploaded)&lt;/name&gt;&lt;offset&gt;0&lt;/offset&gt;&lt;oracle_port&gt;1521&lt;/oracle_port&gt;&lt;oracle_sid&gt;orcl&lt;/oracle_sid&gt;&lt;parallel_loading_script&gt;&lt;![CDATA[(function loadTasks(parallel_job_loader, data_source, import_log, last_success_import_time) {
+
+	// Invoke third party API, create partitions and insert partitions info in parallel job table
+
+})(parallel_job_loader, data_source, import_log, last_success_import_time);]]&gt;&lt;/parallel_loading_script&gt;&lt;parsing_script&gt;&lt;![CDATA[// The input value can be accessed through the variables named "line", "lineNumber" and "result"// The function uses result variable to return parse result back. (function(line,lineNumber,result) {	// add code here})(line,lineNumber,result);]]&gt;&lt;/parsing_script&gt;&lt;properties/&gt;&lt;query&gt;All Rows from Table&lt;/query&gt;&lt;query_timeout&gt;0&lt;/query_timeout&gt;&lt;request_action/&gt;&lt;scp_authentication&gt;Username and Password&lt;/scp_authentication&gt;&lt;scp_password/&gt;&lt;scp_port/&gt;&lt;scp_server/&gt;&lt;scp_user_name/&gt;&lt;sheet_name&gt;1&lt;/sheet_name&gt;&lt;sheet_number&gt;1&lt;/sheet_number&gt;&lt;sql_statement/&gt;&lt;ssh_keyfile_path/&gt;&lt;support_pagination&gt;false&lt;/support_pagination&gt;&lt;sys_class_name&gt;sys_data_source&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:43:46&lt;/sys_created_on&gt;&lt;sys_id&gt;18f08e982fddd31034d3258a6fa4e3ff&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;lab06_cmdb_servers.csv (Uploaded)&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_data_source_18f08e982fddd31034d3258a6fa4e3ff&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:43:47&lt;/sys_updated_on&gt;&lt;table_name/&gt;&lt;type&gt;File&lt;/type&gt;&lt;use_batch_import&gt;false&lt;/use_batch_import&gt;&lt;use_import_connection_alias&gt;false&lt;/use_import_connection_alias&gt;&lt;use_integrated_authentication&gt;false&lt;/use_integrated_authentication&gt;&lt;use_last_run_datetime&gt;false&lt;/use_last_run_datetime&gt;&lt;xpath_root_node/&gt;&lt;zipped&gt;false&lt;/zipped&gt;&lt;/sys_data_source&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1234675105</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>8b2912182f91171034d3258a6fa4e3d1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e3701d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>lab06_cmdb_servers.csv (Uploaded)</target_name>
+<type>Data Source</type>
+<update_domain>global</update_domain>
+<update_guid>24f0ce98beddd310bdbdb037e743c880</update_guid>
+<update_guid_history>24f0ce98beddd310bdbdb037e743c880:-1234675105,e4f0ce98bbddd3103721063e0396ef7d:-757162240</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_script_0791c21c2fddd31034d3258a6fa4e3d8</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_script"&gt;&lt;sys_transform_script action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;map display_value="Lab06 Servers to cmdb_ci_server"&gt;ec2146d82fddd31034d3258a6fa4e371&lt;/map&gt;&lt;order&gt;100&lt;/order&gt;&lt;script&gt;&lt;![CDATA[// Lab 06 - Transform Map "onBefore" script
+// Source: u_lab06_cmdb_servers  -&gt;  Target: cmdb_ci_server
+// Coalesce: serial_number only (set Coalesce = true on that field map)
+// Column names assume the CSV headers became u_name, u_serial_number,
+// u_ip_address, u_os, u_ram, u_cpu_count. Check the Column name list on your
+// import table and edit if they differ.
+
+(function runTransformScript(source, map, log, target /*undefined onStart*/ ) {
+
+    var name   = (source.u_name + '').trim().toLowerCase();
+    var serial = (source.u_serial_number + '').trim();
+    var ip     = (source.u_ip_address + '').trim();
+    var os     = (source.u_os + '').trim();
+
+    // 1. Skip rows with no serial number (it is the coalesce key)
+    if (!serial) {
+        log.warn('Lab06 skipped ' + name + ': serial number is blank');
+        ignore = true;
+        return;
+    }
+
+    // 2. Skip rows with an invalid IPv4 address (blank is allowed)
+    if (ip) {
+        var m = ip.match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/);
+        var valid = m &amp;&amp; m.slice(1).every(function (octet) {
+            return parseInt(octet, 10) &lt;= 255;
+        });
+        if (!valid) {
+            log.warn('Lab06 skipped ' + name + ': invalid IP "' + ip + '"');
+            ignore = true;
+            return;
+        }
+    }
+
+    // 3. Normalise the SOURCE values; the field maps copy them to the target
+    //    (cleaning "target" here would be overwritten by the field maps)
+    source.u_name          = name;
+    source.u_serial_number = serial;
+    source.u_ip_address    = ip;
+    source.u_os            = os;
+
+})(source, map, log, target);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_transform_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:47:15&lt;/sys_created_on&gt;&lt;sys_id&gt;0791c21c2fddd31034d3258a6fa4e3d8&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;onBefore&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_script_0791c21c2fddd31034d3258a6fa4e3d8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:47:15&lt;/sys_updated_on&gt;&lt;when&gt;onBefore&lt;/when&gt;&lt;/sys_transform_script&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;0791c21c2fddd31034d3258a6fa4e3d8&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:47:14&lt;/sys_created_on&gt;&lt;sys_id&gt;dbb1061c2fddd31034d3258a6fa4e302&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:47:14&lt;/sys_updated_on&gt;&lt;table&gt;sys_transform_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1145309303</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>8b2912182f91171034d3258a6fa4e3d6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e69ad60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>onBefore</target_name>
+<type>Transform Script</type>
+<update_domain>global</update_domain>
+<update_guid>d7b1c61c42ddd310b85b0d7f653f64c6</update_guid>
+<update_guid_history>d7b1c61c42ddd310b85b0d7f653f64c6:-1145309303</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab06_cmdb_servers_u_ip_address</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_ip_address" table="u_lab06_cmdb_servers"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=ip_address</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>ip_address</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_ip_address</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab06_cmdb_servers</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:46</sys_created_on><sys_id>5cf0ce982fddd31034d3258a6fa4e328</sys_id><sys_name>ip_address</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab06_cmdb_servers_u_ip_address</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:46</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>946756521</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>8f2912182f91171034d3258a6fa4e3d2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e36ed90000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers.ip_address</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>e0f0ce98d2ddd310cec1181e06a57f4d</update_guid>
+<update_guid_history>e0f0ce98d2ddd310cec1181e06a57f4d:946756521</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_lab06_cmdb_servers_u_name</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_name" table="u_lab06_cmdb_servers"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=name</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>name</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_name</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_lab06_cmdb_servers</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:46</sys_created_on><sys_id>50f0ce982fddd31034d3258a6fa4e324</sys_id><sys_name>name</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_lab06_cmdb_servers_u_name</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:46</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>429141336</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>c32912182f91171034d3258a6fa4e3d3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e36e9c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers.name</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>64f0ce9859ddd3109d044f4bb45c4f47</update_guid>
+<update_guid_history>64f0ce9859ddd3109d044f4bb45c4f47:429141336</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_04710a1c2f1dd31034d3258a6fa4e3e8</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab06 Servers to cmdb_ci_server"&gt;ec2146d82fddd31034d3258a6fa4e371&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_name&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab06_cmdb_servers&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:45:56&lt;/sys_created_on&gt;&lt;sys_id&gt;04710a1c2f1dd31034d3258a6fa4e3e8&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_name&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_04710a1c2f1dd31034d3258a6fa4e3e8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:45:56&lt;/sys_updated_on&gt;&lt;target_field&gt;name&lt;/target_field&gt;&lt;target_table&gt;cmdb_ci_server&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1778641323</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>c72912182f91171034d3258a6fa4e3d4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e567030000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>u_name</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>0c718ed8fbddd310858f76c73a525ad4</update_guid>
+<update_guid_history>0c718ed8fbddd310858f76c73a525ad4:-1778641323</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_c8718ed82fddd31034d3258a6fa4e3df</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Lab06 Servers to cmdb_ci_server"&gt;ec2146d82fddd31034d3258a6fa4e371&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_cpu_count&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_lab06_cmdb_servers&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 16:45:56&lt;/sys_created_on&gt;&lt;sys_id&gt;c8718ed82fddd31034d3258a6fa4e3df&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_cpu_count&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_c8718ed82fddd31034d3258a6fa4e3df&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 16:45:56&lt;/sys_updated_on&gt;&lt;target_field&gt;cpu_count&lt;/target_field&gt;&lt;target_table&gt;cmdb_ci_server&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-237756162</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>cb2912182f91171034d3258a6fa4e3d5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e567b10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table/>
+<target_name>u_cpu_count</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>c8718ed800ddd310007ff688e1ecdbee</update_guid>
+<update_guid_history>c8718ed800ddd310007ff688e1ecdbee:-237756162</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_db_object_1cf0ce982fddd31034d3258a6fa4e317</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access/><actions_access>false</actions_access><alter_access>false</alter_access><caller_access/><client_scripts_access>false</client_scripts_access><configuration_access>false</configuration_access><create_access>false</create_access><create_access_controls>false</create_access_controls><delete_access>false</delete_access><filter_extension/><is_data_interface>false</is_data_interface><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>Lab06 CMDB Servers</label><live_feed_enabled>false</live_feed_enabled><name>u_lab06_cmdb_servers</name><number_ref/><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class display_value="Import Set Row" name="sys_import_set_row">06803e7b8c1103100a22deb6dd2b4e9c</super_class><sys_class_name>sys_db_object</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 16:43:46</sys_created_on><sys_id>1cf0ce982fddd31034d3258a6fa4e317</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Lab06 CMDB Servers</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_db_object_1cf0ce982fddd31034d3258a6fa4e317</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 16:43:46</sys_updated_on><update_access>false</update_access><user_role/><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+<payload_hash>-942241240</payload_hash>
+<remote_update_set display_value="Lab06 - CMDB Server Import">c72912182f91171034d3258a6fa4e3d0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 18:29:38</sys_created_on>
+<sys_id>cf2912182f91171034d3258a6fa4e3d1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a284e36e580000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 18:29:38</sys_updated_on>
+<table>u_lab06_cmdb_servers</table>
+<target_name>Lab06 CMDB Servers</target_name>
+<type>Table</type>
+<update_domain>global</update_domain>
+<update_guid>24f0ce982cddd310c65dd8cb47827241</update_guid>
+<update_guid_history>24f0ce982cddd310c65dd8cb47827241:-942241240</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
